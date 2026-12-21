@@ -1,0 +1,4 @@
+[core]
+    remote = mini
+['remote "mini"']
+    url = ssh://gawork@ssh.mini.pw.edu.pl
