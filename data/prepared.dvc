@@ -1,0 +1,5 @@
+outs:
+- md5: 05276761c761598f9a3f4b5980b3d0ef.dir
+  nfiles: 1
+  hash: md5
+  path: prepared
